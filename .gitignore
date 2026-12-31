@@ -1,0 +1,9 @@
+/target/
+.venv/
+**/dist/
+__pycache__/
+.ruff_cache/
+/release/
+.env
+.env.*
+.local/

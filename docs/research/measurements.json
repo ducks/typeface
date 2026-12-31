@@ -1,0 +1,70 @@
+[
+  {
+    "routes": 5,
+    "nested_bytes": 29808,
+    "seconds": 0.221,
+    "bytes": 32268,
+    "glyphs": 148,
+    "lookups": 1,
+    "median_ns": 1497.0,
+    "peak_kib": 41320,
+    "validation": "pass",
+    "tables": {
+      "glyf": 13234,
+      "GSUB": 110,
+      "TFAC": 506,
+      "COLR": 104
+    }
+  },
+  {
+    "routes": 25,
+    "nested_bytes": 43964,
+    "seconds": 0.338,
+    "bytes": 56264,
+    "glyphs": 213,
+    "lookups": 2,
+    "median_ns": 1660.5,
+    "peak_kib": 43108,
+    "validation": "pass",
+    "tables": {
+      "glyf": 34468,
+      "GSUB": 304,
+      "TFAC": 1550,
+      "COLR": 464
+    }
+  },
+  {
+    "routes": 100,
+    "nested_bytes": 94996,
+    "seconds": 0.899,
+    "bytes": 144196,
+    "glyphs": 438,
+    "lookups": 2,
+    "median_ns": 1626.0,
+    "peak_kib": 49940,
+    "validation": "pass",
+    "tables": {
+      "glyf": 112318,
+      "GSUB": 934,
+      "TFAC": 5520,
+      "COLR": 1814
+    }
+  },
+  {
+    "routes": 500,
+    "nested_bytes": 372732,
+    "seconds": 3.814,
+    "bytes": 618732,
+    "glyphs": 1638,
+    "lookups": 3,
+    "median_ns": 1744.0,
+    "peak_kib": 130388,
+    "validation": "pass",
+    "tables": {
+      "glyf": 527438,
+      "GSUB": 4322,
+      "TFAC": 27869,
+      "COLR": 9014
+    }
+  }
+]

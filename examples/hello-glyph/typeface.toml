@@ -1,0 +1,82 @@
+publisher="moist"
+name = "Hello Glyph"
+version = "0.1.0"
+family = "Hello Glyph"
+slug = "hello-glyph"
+entry = "home"
+theme = "dark"
+width = 800
+height = 480
+padding = 40
+gap = 16
+
+[components.header]
+kind = "row"
+children = ["brand", "edition"]
+[components.brand]
+kind = "logo"
+text = "TYPEFACE"
+accent = true
+size = 18
+[components.edition]
+kind = "text"
+text = "MOIST RESEARCH     /     01"
+size = 14
+align = "right"
+[components.rule]
+kind = "rule"
+[components.title]
+kind = "heading"
+text = "{title}"
+size = 62
+[components.intro]
+kind = "text"
+text = "This application is a font."
+size = 25
+[components.nav]
+kind = "navigation"
+size = 23
+gap = 8
+accent = true
+height = 107
+[components.footer]
+kind = "footer"
+text = "Everything is a character."
+[components.back]
+kind = "footer"
+text = "Backspace to return"
+accent = true
+[components.about]
+kind = "text"
+text = "Every page you see is a glyph. Your editor keeps the letters you type. The font turns those letters into a screen."
+height = 155
+[components.one]
+kind = "text"
+text = "A pocket atlas of letters. Each map fits on one line."
+height = 155
+[components.two]
+kind = "text"
+text = "A notebook for quiet places. Erase a letter to go back."
+height = 155
+[components.end]
+kind = "stack"
+children = ["rule", "back"]
+gap = 18
+
+[routes.home]
+title = "HELLO GLYPH"
+blocks = ["header","rule","title","intro","nav","rule","footer"]
+keys = { a = "about", p = "projects" }
+[routes.about]
+title = "About"
+blocks = ["header","rule","title","about","end"]
+[routes.projects]
+title = "Projects"
+blocks = ["header","rule","title","nav","end"]
+keys = { 1 = "atlas", 2 = "notebook" }
+[routes.atlas]
+title = "Letter Atlas"
+blocks = ["header","rule","title","one","end"]
+[routes.notebook]
+title = "Quiet Notes"
+blocks = ["header","rule","title","two","end"]

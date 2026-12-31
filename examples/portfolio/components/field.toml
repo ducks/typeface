@@ -1,0 +1,7 @@
+[components.Field]
+params={title="String",published="String"}
+slots=["copy"]
+body=[
+ {kind="Label",color="accent",text="{props.published|date}  /  {props.title}"},
+ {kind="Slot",name="copy"}
+]

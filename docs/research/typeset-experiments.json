@@ -1,0 +1,22 @@
+{
+  "dark": 37660,
+  "light": 37764,
+  "compact": 37700,
+  "two_palettes": 37680,
+  "palettes_after_ots": 2,
+  "combined_viewports": 46356,
+  "ots_preserves_TFAC": false,
+  "applications": [
+    "ttps://portfolio.example/",
+    "ttps://placeville.example/",
+    "ttps://typeface.example/catalogue",
+    "ttps://forum.example/alphabet",
+    "ttps://research.example/"
+  ],
+  "publication_bytes": {
+    "svg": 126274,
+    "txt": 656,
+    "html": 1519
+  },
+  "directory_bytes": 54364
+}

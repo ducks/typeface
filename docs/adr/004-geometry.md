@@ -1,0 +1,7 @@
+# 004 · Share repeated ink and retain a single screen advance
+
+Accepted for Typeset. The [100-screen comparison](../research/typeset-measurements.json) holds visible content constant. The flat strategy repeats all fallback placements and allocates separate paint groups. It took 401,796 bytes and 678 glyphs. The nested variant used 219,792 bytes and 381 glyphs, saving 45.3%. Both passed independent validation. Chromium exercised the default across all four new projects and a monochrome portfolio.
+
+A single complete outline per screen is predictable but duplicates placements. We share source outlines at each size, cache normalized vector shapes, and reuse identical ordered placement lists by paint. COLR v0 and CPAL reuse those lists. A plain screen references its ink composites without its background. Headers and footers share only if the entire corresponding group matches. There is no general subtree optimizer. A separate shaped sequence of positioned output glyphs would expose additional advances, cursor and break opportunities and need new context rules to identify the next state. Keep one shaped glyph per state.
+
+Flat composition remains a measurement switch. The legacy fixture retains its original fallback representation. A CPAL pair was smaller than separate builds, but palettes alone cannot change geometry or select themselves. Keep separate families per theme and viewport. See the [experiment log](../research/typeset-scaling.md).

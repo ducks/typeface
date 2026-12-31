@@ -1,0 +1,7 @@
+[
+ {"name":"General Purpose Portfolio","destination":"ttps://portfolio.example/"},
+ {"name":"Placeville","destination":"ttps://placeville.example/"},
+ {"name":"Component Catalogue","destination":"ttps://typeface.example/catalogue"},
+ {"name":"Forum Alphabet","destination":"ttps://forum.example/alphabet"},
+ {"name":"Moist Research","destination":"ttps://research.example/"}
+]

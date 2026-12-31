@@ -1,0 +1,87 @@
+[pages.type]
+title="Typography"
+body=[{kind="SpecimenSheet",slots={examples=[
+ {kind="Heading",text="Ångström / Příliš",size=32,weight=400},
+ {kind="Text",text="Příliš žluťoučký kůň úpěl ďábelské ódy.\nSmörgåsbord • café • office",leading=28},
+ {kind="Code",text="typeface build --viewport compact"},
+ {kind="Quote",text="Everything is a character."},
+ {kind="Label",text="CAPTION   /   014",tracking=2,color="accent"},
+ {kind="Caption",text="A combining acute accent and an ffi ligature.",color="muted"}
+]}}]
+[pages.colors]
+title="Colors and surfaces"
+body=[
+ {kind="Rectangle",height=44,color="$colors.foreground"},
+ {kind="Label",text="Foreground"},
+ {kind="Rectangle",height=44,color="accent"},
+ {kind="Label",text="Accent"},
+ {kind="Row",children=[
+  {kind="Rectangle",height=44,color="muted"},
+  {kind="Rectangle",height=44,color="border"}
+ ]},
+ {kind="Caption",text="Muted   /   Border"}
+]
+[pages.layout]
+title="Columns and spans"
+body=[
+ {kind="Grid",columns=3,gap=8,children=[
+  {kind="Rectangle",color="accent",span=2,height=48},
+  {kind="Rectangle",color="muted",height=48},
+  {kind="Rectangle",color="border",height=48},
+  {kind="Rectangle",color="foreground",span=2,height=48}
+ ]},
+ {kind="Box",padding=12,min_height=100,children=[
+  {kind="Text",align="center",text="Two spans on a three-column grid."}
+ ]},
+ {kind="Line",height=2,color="accent",max_width=120,justify="center"}
+]
+[pages.navigation]
+title="Navigation"
+keys={n="next"}
+body=[
+ {kind="Breadcrumb",color="muted"},
+ {kind="Menu",active="n"},
+ {kind="Pagination",to="next",text="Next specimen",color="accent"},
+ {kind="Link",to="action:copy",text="Copy in host"},
+ {kind="Caption",text="External targets need a compatible host. The font only draws the label."}
+]
+[pages.next]
+title="Page two"
+body=[{kind="Breadcrumb",size=16},{kind="Text",text="Delete n to return to the previous sheet."}]
+[pages.table]
+title="Tables and lists"
+body=[
+ {kind="Table",size=17,gap=6,rows=[["Role","Size","Weight"],["Label","15","700"],["Body","20","400"]]},
+ {kind="Divider",color="border"},
+ {kind="DefinitionList",size=16,items=[["em","One viewport high"],["Advance","One screen wide"]]},
+ {kind="List",items=["First row","Second row"],size=17}
+]
+[pages.metrics]
+title="Metrics"
+body=[
+ {kind="MetricStrip",props={a=10,b=2}},
+ {kind="Badge",text="Sample",color="accent"},
+ {kind="Progress",value=65,height=12,color="accent"},
+ {kind="Caption",text="Illustrative progress   /   65 percent"}
+]
+[pages.art]
+title="Icons and patterns"
+body=[
+ {kind="Pattern",asset="tile",tile="$patterns.tile",height=48,color="accent",alt="Diagonal hatching"},
+ {kind="Row",gap=12,children=[
+  {kind="Circle",width=64,height=64,color="muted"},
+  {kind="Icon",asset="compass",height=64,width=64,alt="Compass"},
+  {kind="Path",d="M0 100L50 0L100 100Z",width=64,height=64,color="accent",alt="Triangle"}
+ ]},
+ {kind="Caption",text="An eight-unit tile fills the content width."}
+]
+[pages.spacing]
+title="Spacing"
+body=[
+ {kind="Text",text="Eight units"},
+ {kind="Spacer",height="$spacing.sm"},
+ {kind="Divider",color="border"},
+ {kind="Spacer",height="$spacing.xl"},
+ {kind="Text",text="Forty units"},
+ {kind="Rectangle",width=120,height=28,radius=0,color="accent",margin=4}
+]

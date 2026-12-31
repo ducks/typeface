@@ -1,0 +1,967 @@
+[
+  {
+    "name": "embedded",
+    "font": "v01/original.ttf",
+    "expected": {
+      "status": "unverified",
+      "diagnostic": "embedded",
+      "allowed": [
+        "inspect",
+        "text",
+        "routes",
+        "destinations"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": "input",
+      "warnings": []
+    }
+  },
+  {
+    "name": "signed",
+    "font": "v01/original.ttf",
+    "envelope": "original",
+    "trust": true,
+    "expected": {
+      "status": "verified",
+      "diagnostic": "pinned",
+      "allowed": [
+        "inspect",
+        "text",
+        "routes",
+        "destinations",
+        "local-map"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": "input",
+      "warnings": []
+    }
+  },
+  {
+    "name": "unknown publisher",
+    "font": "v01/original.ttf",
+    "envelope": "original",
+    "expected": {
+      "status": "unverified",
+      "diagnostic": "unknown-publisher",
+      "allowed": [
+        "inspect",
+        "text",
+        "routes",
+        "destinations"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": "input",
+      "warnings": []
+    }
+  },
+  {
+    "name": "publisher derivative",
+    "font": "v01/sanitized.ttf",
+    "envelope": "sanitized",
+    "trust": true,
+    "expected": {
+      "status": "verified",
+      "diagnostic": "publisher-derivative",
+      "allowed": [
+        "inspect",
+        "text",
+        "routes",
+        "destinations",
+        "local-map"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": "input",
+      "warnings": []
+    }
+  },
+  {
+    "name": "v01/sanitized.ttf",
+    "font": "v01/sanitized.ttf",
+    "expected": {
+      "status": "visual-only",
+      "diagnostic": "absent",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "legacy/original.ttf",
+    "font": "legacy/original.ttf",
+    "expected": {
+      "status": "visual-only",
+      "diagnostic": "absent",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "legacy/bare.ttf",
+    "font": "legacy/bare.ttf",
+    "expected": {
+      "status": "visual-only",
+      "diagnostic": "absent",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "legacy/sanitized.ttf",
+    "font": "legacy/sanitized.ttf",
+    "expected": {
+      "status": "visual-only",
+      "diagnostic": "absent",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "font",
+    "font": "v01/original.ttf",
+    "change": "font",
+    "envelope": "original",
+    "trust": true,
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "artifact",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "signature",
+    "font": "v01/original.ttf",
+    "change": "signature",
+    "envelope": "original",
+    "trust": true,
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "signature",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "mismatch",
+    "font": "v01/original.ttf",
+    "change": "mismatch",
+    "envelope": "original",
+    "trust": true,
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "manifest",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "altered",
+    "font": "v01/original.ttf",
+    "change": "altered",
+    "envelope": "original",
+    "trust": true,
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "manifest",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "absent",
+    "font": "v01/original.ttf",
+    "change": "absent",
+    "envelope": "original",
+    "trust": true,
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "missing",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "badfont",
+    "font": "v01/original.ttf",
+    "change": "badfont",
+    "envelope": "original",
+    "trust": true,
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "font",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "unbound",
+    "font": "v01/original.ttf",
+    "change": "unbound",
+    "envelope": "original",
+    "trust": true,
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "unbound",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "transformation",
+    "font": "v01/sanitized.ttf",
+    "envelope": "sanitized",
+    "change": "transform",
+    "expected": {
+      "status": "unsupported",
+      "diagnostic": "transform",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "malformed",
+    "font": "v01/sanitized.ttf",
+    "change": "malformed",
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "encoding",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "oversized",
+    "font": "v01/sanitized.ttf",
+    "change": "oversized",
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "size",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "duplicate",
+    "font": "v01/sanitized.ttf",
+    "change": "duplicate",
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "duplicate",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "invalidutf",
+    "font": "v01/sanitized.ttf",
+    "change": "invalidutf",
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "encoding",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "conflict",
+    "font": "v01/original.ttf",
+    "change": "conflict",
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "conflict",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "identity",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "application",
+      "A"
+    ],
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "schema",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "publisher",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "publisher",
+      "m/../../"
+    ],
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "schema",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "version",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "spec",
+      "1.0"
+    ],
+    "expected": {
+      "status": "unsupported",
+      "diagnostic": "version",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "missing",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "name",
+      null
+    ],
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "schema",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "unknown field",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "other",
+      "x"
+    ],
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "schema",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "optional extension",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "extensions",
+      {
+        "example": true
+      }
+    ],
+    "expected": {
+      "status": "unverified",
+      "diagnostic": "unsigned",
+      "allowed": [
+        "inspect",
+        "text",
+        "routes",
+        "destinations"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": "input",
+      "warnings": []
+    }
+  },
+  {
+    "name": "required capability",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "required",
+      [
+        "shell"
+      ]
+    ],
+    "expected": {
+      "status": "unsupported",
+      "diagnostic": "required",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "optional",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "optional",
+      [
+        "applications",
+        "resources",
+        "editing",
+        "future"
+      ]
+    ],
+    "expected": {
+      "status": "unverified",
+      "diagnostic": "unsigned",
+      "allowed": [
+        "inspect",
+        "text",
+        "routes",
+        "destinations"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": "input",
+      "warnings": [
+        "future"
+      ]
+    }
+  },
+  {
+    "name": "feature",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "features",
+      [
+        "liga"
+      ]
+    ],
+    "expected": {
+      "status": "unsupported",
+      "diagnostic": "required",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "missing feature",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "features",
+      []
+    ],
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "feature",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "entry",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "entry.route",
+      "/absent"
+    ],
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "entry",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "route",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "routes.1.id",
+      "/../x"
+    ],
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "schema",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "duplicate route",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "routes.1.id",
+      "/"
+    ],
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "duplicate",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "sequence",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "routes.1.sequence",
+      "@ii"
+    ],
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "route",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "variant",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "variants",
+      [
+        "bad"
+      ]
+    ],
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "variant",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "bad role",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "routes.0.content.0.role",
+      "script"
+    ],
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "schema",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "local",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "destinations.0.target",
+      "/missing"
+    ],
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "destination",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "credential",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "destinations.1.target",
+      "ttps://user:pw@a/"
+    ],
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "destination",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "resource",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "destinations.6.target",
+      "file:///etc"
+    ],
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "destination",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "ambiguous",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "destinations.1.target",
+      "ttps://example/%2f"
+    ],
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "destination",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "action",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "destinations.0",
+      {
+        "from": "/",
+        "kind": "HostAction",
+        "name": "test",
+        "target": "action:shell"
+      }
+    ],
+    "expected": {
+      "status": "unsupported",
+      "diagnostic": "action",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  },
+  {
+    "name": "copy",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "destinations.0",
+      {
+        "from": "/",
+        "kind": "HostAction",
+        "name": "copy",
+        "target": "action:copy"
+      }
+    ],
+    "expected": {
+      "status": "unverified",
+      "diagnostic": "unsigned",
+      "allowed": [
+        "inspect",
+        "text",
+        "routes",
+        "destinations"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": "input",
+      "warnings": []
+    }
+  },
+  {
+    "name": "missing cap",
+    "font": "v01/sanitized.ttf",
+    "patch": [
+      "optional",
+      []
+    ],
+    "expected": {
+      "status": "invalid",
+      "diagnostic": "capability",
+      "allowed": [
+        "inspect"
+      ],
+      "prohibited": [
+        "execute",
+        "fetch",
+        "install"
+      ],
+      "semantics": null,
+      "warnings": []
+    }
+  }
+]

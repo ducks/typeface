@@ -1,0 +1,49 @@
+publisher="moist"
+typeset=2
+name="Placeville"
+family="Placeville Directory"
+version="0.2.0"
+slug="placeville"
+entry="home"
+layout="Municipal"
+viewport="desktop"
+theme="ivory"
+imports=["app/municipal.toml"]
+[viewports.desktop]
+width=900
+height=640
+[themes]
+ivory="themes/ivory.toml"
+[pages.home]
+title="YOU ARE HERE."
+keys={s="services",t="transit",a="airport",p="parks",b="business",i="info",v="about"}
+body=[{kind="Grid",columns=3,gap=24,children=[
+ {kind="Menu",span=2,gap=10,size=22},
+ {kind="Stack",gap=14,children=[
+  {kind="Label",text="VISITOR DESK",color="accent",tracking=2},
+  {kind="Text",text="Start at General Purpose Circle. Main Street runs north from the plaza.",size=18},
+  {kind="Line",height=3,color="accent"},
+  {kind="Caption",text="Fictional municipal directory"}
+ ]}
+]}]
+[pages.services]
+title="Municipal services"
+body=[{kind="List",items=["Public works and street repairs","Library and community rooms","Cemetery office / Here forever"]}]
+[pages.transit]
+title="Transportation"
+body=[{kind="Text",text="Walk along Railroad Avenue from the plaza to the market. The regional railway runs north of the town center."}]
+[pages.airport]
+title="Airport"
+body=[{kind="Label",text="ANYWHERE BUT HERE",color="accent"},{kind="Text",text="Find ground transportation outside arrivals. The town information counter is in the main hall."}]
+[pages.parks]
+title="Parks"
+body=[{kind="List",items=["General Purpose Circle","Orchard Square","South Terrace"]}]
+[pages.business]
+title="Local businesses"
+body=[{kind="DefinitionList",items=[["Mainline Coffee","124 Railroad Avenue"],["Live Noods","Noodle shop"],["Circle Market","Groceries"]]}]
+[pages.info]
+title="Municipal information"
+body=[{kind="Text",text="Bring questions about streets and public spaces to the information desk at General Purpose Circle."}]
+[pages.about]
+title="About Placeville"
+body=[{kind="Text",text="Placeville is a fictional town built around two streets and a circular public plaza. This directory is a design study."}]

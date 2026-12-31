@@ -1,0 +1,288 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "spec": {
+      "const": "0.1"
+    },
+    "publisher": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 97,
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "application": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 97,
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 8192
+    },
+    "release": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "variant": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 97,
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 97,
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "maxItems": 128,
+      "minItems": 1
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "route": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512,
+          "pattern": "^/[a-z0-9/-]*$"
+        },
+        "sequence": {
+          "const": "@"
+        }
+      },
+      "required": [
+        "route",
+        "sequence"
+      ]
+    },
+    "features": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 97,
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "maxItems": 64,
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "required": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 97,
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "maxItems": 64,
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "optional": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 97,
+        "pattern": "^[a-z0-9][a-z0-9-]*$"
+      },
+      "maxItems": 64,
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "routes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512,
+            "pattern": "^/[a-z0-9/-]*$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          },
+          "sequence": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192,
+            "pattern": "^@[a-z0-9]{0,8}$"
+          },
+          "content": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "role": {
+                      "enum": [
+                        "heading",
+                        "paragraph",
+                        "label",
+                        "image",
+                        "control"
+                      ]
+                    },
+                    "text": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 8192
+                    }
+                  },
+                  "required": [
+                    "role",
+                    "text"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "role": {
+                      "const": "list"
+                    },
+                    "items": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 8192
+                      },
+                      "maxItems": 128,
+                      "minItems": 1
+                    }
+                  },
+                  "required": [
+                    "role",
+                    "items"
+                  ]
+                },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "role": {
+                      "const": "table"
+                    },
+                    "rows": {
+                      "type": "array",
+                      "items": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 8192
+                        },
+                        "maxItems": 12,
+                        "minItems": 1
+                      },
+                      "maxItems": 128,
+                      "minItems": 1
+                    }
+                  },
+                  "required": [
+                    "role",
+                    "rows"
+                  ]
+                }
+              ]
+            },
+            "maxItems": 4096,
+            "minItems": 0
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "sequence",
+          "content"
+        ]
+      },
+      "maxItems": 1024,
+      "minItems": 1
+    },
+    "destinations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "from": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512,
+            "pattern": "^/[a-z0-9/-]*$"
+          },
+          "kind": {
+            "enum": [
+              "LocalRoute",
+              "ExternalApplication",
+              "ExternalResource",
+              "HostAction"
+            ]
+          },
+          "target": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 512
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8192
+          }
+        },
+        "required": [
+          "from",
+          "kind",
+          "target",
+          "name"
+        ]
+      },
+      "maxItems": 8192,
+      "minItems": 0
+    },
+    "language": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 8192,
+      "pattern": "^[a-z]{2,3}$"
+    },
+    "extensions": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "spec",
+    "publisher",
+    "application",
+    "name",
+    "release",
+    "variant",
+    "variants",
+    "entry",
+    "features",
+    "required",
+    "optional",
+    "routes",
+    "destinations",
+    "language"
+  ]
+}

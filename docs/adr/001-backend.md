@@ -1,0 +1,5 @@
+# 001 · Rust front end and replaceable backend
+
+Accepted for Hello Glyph. [Serde](https://serde.rs/) and [clap](https://docs.rs/clap/) provide strict records and command parsing. [ttf-parser](https://docs.rs/ttf-parser/) supplies borrowed metric access. [rustybuzz](https://github.com/harfbuzz/rustybuzz) checks output independently of FontTools, with [HarfBuzz](https://github.com/harfbuzz/harfbuzz) as a second implementation sharing algorithmic ancestry.
+
+[Fontations](https://github.com/googlefonts/fontations) offers read-fonts for typed access, write-fonts for serialization and skrifa for higher-level metrics and outlines. Revisit a native backend once the scene contract stabilizes. FontBuilder and [feaLib](https://fonttools.readthedocs.io/en/latest/feaLib/index.html) already handle table dependencies, pen drawing and feature assembly, at the cost of Python at build time. [Kurbo](https://github.com/linebender/kurbo) is useful for curve manipulation and [Lyon](https://github.com/nical/lyon) for tessellation. Neither is needed for translated quadratic outlines.

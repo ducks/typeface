@@ -1,0 +1,66 @@
+[components.Masthead]
+body=[{kind="Header",height="$dimensions.mast",children=[
+ {kind="Grid",columns=10,gap=0,children=[
+  {kind="Image",asset="duck",width=31,height=22,alt="General Purpose Design"},
+  {kind="Label",span=7,text="$app.name",weight=700,size=16,tracking=1},
+  {kind="Code",span=2,text="$page.sequence",color="accent",align="right",size=17}
+ ]}
+]}]
+
+[components.GpdNavigation]
+body=[{kind="Navigation",size=19,gap="$spacing.sm",color="accent"}]
+
+[components.Shell]
+slots=["content"]
+body=[{kind="Layout",padding="$spacing.xl",gap="$spacing.md",children=[
+ {kind="Masthead"},
+ {kind="Divider",color="border",height="$geometry.border_width"},
+ {kind="Container",height="$dimensions.body",gap="$spacing.md",children=[
+   {kind="Heading",text="$page.title",size="$typography.title",family="$typography.family"},
+   {kind="Slot",name="content"}
+ ]},
+ {kind="Divider",color="border"},
+ {kind="GpdFooter"}
+]}]
+
+[components.GpdFooter]
+body=[{kind="Row",children=[
+ {kind="Footer",text="Lowercase keys",when="$page.home",color="muted"},
+ {kind="Back",when="$page.home",equals=false,size=15,color="muted"},
+ {kind="Footer",text="TYPEFACE   /   02",align="right",color="accent"}
+]}]
+
+[components.ProjectListing]
+params={name="String",language="String",to="Route"}
+body=[{kind="Grid",columns=3,children=[
+ {kind="Link",text="$props.name",to="$props.to",span=2,color="accent",size=18},
+ {kind="Badge",text="$props.language",align="right",size=14,color="muted"}
+]}]
+
+[components.ProjectDetail]
+params={language="String",description="String",category="String"}
+defaults={category="Software"}
+body=[{kind="Section",gap=24,children=[
+ {kind="Label",text="{props.category}  /  {props.language}",color="accent"},
+ {kind="Text",text="$props.description",size="$typography.body"},
+ {kind="Divider",color="border"},
+ {kind="Breadcrumb",color="muted",size=15}
+]}]
+
+[components.ResearchListing]
+params={title="String",summary="String"}
+body=[{kind="Stack",gap="$spacing.xs",children=[
+ {kind="Label",text="$props.title",color="accent"},
+ {kind="Text",text="$props.summary",size=18}
+]}]
+
+[components.MetricStrip]
+params={a="Int",b="Int"}
+body=[{kind="Row",gap=8,children=[
+ {kind="Metric",value="$props.a",text="pages",size=18},
+ {kind="Metric",value="$props.b",text="themes",size=18}
+]}]
+
+[components.SpecimenSheet]
+slots=["examples"]
+body=[{kind="Section",gap=16,children=[{kind="Slot",name="examples"}]}]

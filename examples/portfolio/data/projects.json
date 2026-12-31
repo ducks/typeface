@@ -1,0 +1,11 @@
+[
+ {"key":"1","id":"claux","name":"claux","language":"Rust","description":"A workspace for running coding agents from several providers. Keep the project in view while you switch models."},
+ {"key":"2","id":"llm-mux","name":"llm-mux","language":"Rust","description":"One place to route language model requests. Compare the answers to a single prompt across providers."},
+ {"key":"3","id":"replaybook","name":"replaybook","language":"Rust","description":"Keep a record of an agent run and revisit the steps that changed the result."},
+ {"key":"4","id":"nixify","name":"Nixify","language":"Nix","description":"Package a development environment alongside a project so another machine can reproduce it."},
+ {"key":"5","id":"zoned","name":"Zoned","language":"Rust","description":"Change one street in a fictional town and measure which shops a resident can reach on foot."},
+ {"key":"6","id":"rattle","name":"Rattle","language":"Research","description":"A laboratory for small experiments in software behavior. Keep the input, the result and the failed attempts together."},
+ {"key":"7","id":"showrunner","name":"Showrunner","language":"Tools","description":"Plan a production as a sequence of cues and give each cue a place in the running order."},
+ {"key":"8","id":"typeface","name":"Typeface","language":"Rust","description":"An application framework for fonts. The page you are reading is a TrueType composite glyph."},
+ {"key":"9","id":"discourse-font","name":"discourse-font","language":"Python","description":"A forum you can open by typing a capital letter. The experiment that led to Typeface."}
+]

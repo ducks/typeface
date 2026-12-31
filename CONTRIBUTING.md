@@ -1,0 +1,5 @@
+# Contributing
+
+Use nix develop or a Rust toolchain with rustfmt and clippy plus a Python virtual environment populated from requirements.txt. Run make fmt and make check. Include a failing graph or shaping example with bug fixes and record host versions for compatibility claims. Update the schema and ADRs when changing compilation semantics. Preserve third-party notices and avoid committing private fonts or live data. Treat fonts and application directories from others as untrusted. Use isolated builds with resource limits.
+
+For Typeset changes run make experiments and make browser pango when the host dependencies are available. Update snapshots with make specimens only after inspecting the change. Keep the private scene cache out of projects. Do not add secrets, third-party commercial fonts or personal assets to the examples or publication directories. Use a clean checkout when packaging a release. Document new authoring fields in docs/typeset.md and any TFAC changes in docs/architecture/metadata.md.

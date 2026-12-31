@@ -1,0 +1,53 @@
+[pages.home]
+title="General Purpose Engineer"
+keys={a="about",p="projects",r="research",d="design",b="notes",f="pond"}
+body=[
+ {kind="Grid",columns=2,gap=24,when="$viewport.compact",equals=false,children=[
+   {kind="GpdNavigation"},
+   {kind="Stack",gap=16,children=[
+    {kind="Label",text="SELECTED PROJECTS",color="muted"},
+    {kind="Text",text="claux   /   llm-mux   /   replaybook"},
+    {kind="Text",text="Rattle   /   Zoned   /   Showrunner"},
+    {kind="Text",text="Nixify   /   Typeface   /   discourse-font"},
+    {kind="Divider",color="border"},
+    {kind="Caption",text="A field edition in type. All data lives in this file.",color="muted"}
+   ]}
+ ]},
+ {kind="GpdNavigation",when="$viewport.compact"}
+]
+[pages.about]
+title="About"
+body=[{kind="Quote",text="I make tools for people who spend their days reading code, drawing letters and asking what else a file can do."}]
+[pages.projects]
+title="Selected projects"
+body=[{kind="Stack",gap=12,children=[
+ {kind="For",each="data.projects",sort="key",children=[
+  {kind="ProjectListing",props={name="$item.name",language="$item.language",to="projects/{item.id}"}}
+ ]}
+]}]
+[generate.projects]
+parent="projects"
+each="data.projects"
+title="$item.name"
+body=[{kind="ProjectDetail",props={language="$item.language",description="$item.description"}}]
+[pages.research]
+title="Research"
+body=[{kind="For",each="data.research.studies",children=[
+ {kind="ResearchListing",props={title="$item.title",summary="$item.summary"}}
+]}]
+[pages.design]
+title="Design"
+body=[{kind="For",each="data.design",children=[
+ {kind="ResearchListing",props={title="$item.name",summary="$item.description"}}
+]}]
+[pages.notes]
+title="Field notes"
+body=[{kind="Field",props={title="$data.note.title",published="$data.note.date"},slots={copy=[{kind="Text",text="$data.note.body"}]}}]
+[pages.pond]
+title="The Pond"
+body=[
+ {kind="Text",text="A small census of the projects in this field edition, grouped by the labels on their cards.",size=18},
+ {kind="Stack",gap=5,children=[{kind="For",each="data.projects",group="language",children=[
+   {kind="Metric",text="$item.name",value="$item.count",size=18}
+ ]}]}
+]

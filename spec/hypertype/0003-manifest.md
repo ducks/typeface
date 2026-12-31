@@ -1,0 +1,11 @@
+# 3 · Manifest
+
+The semantic file MUST be named `application.manifest.json` in a package. An envelope identifies its single font by digest, independent of filename. The conventional names are `application.ttf` and `release.json`. Read only files explicitly selected by the operator or fixed package members. No field may direct file access.
+
+Both JSON documents MUST use strict UTF-8 without BOM, valid Unicode scalars, unique member names after escape decoding and no numeric literals. Strings, arrays, objects, null and booleans suffice in this profile. Maximum semantic bytes 8 MiB, envelope 4096 bytes, font 64 MiB, 128 sfnt records, 32 nested containers. Documents MUST stay within 600000 raw double quote characters and 120000 raw opening brace or bracket characters combined. Reject oversized inputs before expensive processing. Readers MUST reject overlapping tables, duplicate tags, offsets outside the artifact and missing required TrueType core tables. Semantic recognition alone cannot certify font safety.
+
+Apply the [manifest schema](schemas/manifest.json) and [release schema](schemas/release.json) as JSON Schema 2020-12 with no external retrieval. All fields are required except semantic extensions and the two optional paired sets in the envelope. Patterns MUST match entire strings. Name and release MUST exclude LF. See chapters 2 and 5–7 for additional constraints. The selected variant MUST occur exactly once in the duplicate-free variants array. This list MAY include only the current variant. Other listed variants describe availability and MUST acquire separate bindings before use.
+
+Both spec fields MUST equal "0.1". Any other advertised major or minor is unsupported until explicitly implemented. Missing fields, unknown top-level members, malformed encodings, duplicate IDs and inconsistent references are invalid. Unknown optional fields belong only in extensions, an inert object whose contents MAY be ignored. An extension MUST NOT carry mandatory behavior. New security requirements need explicit negotiated support through required capabilities or a new version. A client MUST NOT retry with a weaker profile after a validation failure.
+
+**Rationale.** This early profile chooses a narrow JSON subset and fixed paths to minimize divergent parsers and ambient authority.

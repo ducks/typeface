@@ -1,0 +1,13 @@
+target
+.git
+.venv
+**/dist
+release
+.aws
+.agents
+.codex
+.env*
+**/.env*
+**/__pycache__
+.ruff_cache
+**/.local

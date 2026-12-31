@@ -1,0 +1,14 @@
+[components.Municipal]
+slots=["content"]
+body=[{kind="Page",padding=44,gap=17,children=[
+ {kind="Row",children=[
+  {kind="Heading",text="Placeville",size=26},
+  {kind="Code",text="DIRECTORY   /   {page.sequence}",align="right",color="muted"}
+ ]},
+ {kind="Line",height=5,color="accent"},
+ {kind="Heading",text="$page.title",size=52,tracking=-1},
+ {kind="Section",height=325,gap=18,children=[{kind="Slot",name="content"}]},
+ {kind="Divider",height=2},
+ {kind="Back",when="$page.home",equals=false,color="accent"},
+ {kind="Footer",when="$page.home",text="Type a lowercase letter to open a service.",color="muted"}
+]}]

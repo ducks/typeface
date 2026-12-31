@@ -1,0 +1,41 @@
+publisher="moist"
+typeset=2
+name="Hypertype Directory"
+slug="directory"
+family="Hypertype Directory"
+imports=["@gpd/components.toml"]
+version="0.2.0"
+entry="home"
+layout="Shell"
+theme="gruvbox-dark"
+viewport="desktop"
+[themes]
+gruvbox-dark="@gpd/dark.toml"
+gruvbox-light="@gpd/light.toml"
+[viewports.desktop]
+width=960
+height=640
+[viewports.compact]
+width=480
+height=640
+[assets.duck]
+path="$illustrations.duck"
+license="General Purpose Design brand artwork, used for this specimen"
+[data]
+apps="applications.json"
+[pages.home]
+title="Application fonts"
+keys={i="instructions"}
+body=[
+ {kind="For",each="data.apps",children=[
+ {kind="Link",text="$item.name",to="$item.destination",color="accent",size=17}
+ ]},
+ {kind="Divider",color="border"},
+ {kind="Navigation",size=17}
+]
+[pages.instructions]
+title="How to read a link"
+body=[
+ {kind="Text",text="These identifiers describe applications for a future host. This font cannot fetch them. Copying your input copies the route, not the links.",size=18},
+ {kind="Link",to="https://github.com/ducks/typeface",text="Source",size=16,color="accent"}
+]

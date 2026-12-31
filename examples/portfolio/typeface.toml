@@ -1,0 +1,28 @@
+publisher="moist"
+typeset=2
+name="General Purpose Engineer"
+slug="portfolio"
+family="General Purpose Portfolio"
+imports=["@gpd/components.toml","app/pages.toml","components/field.toml"]
+version="0.2.0"
+entry="home"
+layout="Shell"
+theme="gruvbox-dark"
+viewport="desktop"
+[themes]
+gruvbox-dark="@gpd/dark.toml"
+gruvbox-light="@gpd/light.toml"
+[viewports.desktop]
+width=960
+height=640
+[viewports.compact]
+width=480
+height=640
+[assets.duck]
+path="$illustrations.duck"
+license="General Purpose Design brand artwork, used for this specimen"
+[data]
+projects="data/projects.json"
+research="data/research.toml"
+design="data/design.csv"
+note="data/note.md"

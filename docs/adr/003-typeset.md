@@ -1,0 +1,5 @@
+# 003 · Extend TOML with a versioned application model
+
+Accepted. TOML inline child arrays and named tables cover a bounded tree with typed properties, calls, slots and local datasets. A new file extension and custom parser would add syntax, quoting and tooling maintenance. XML simplifies mixed text but complicates typed values and introduces another generic document parser. A separate JSON or YAML node language would duplicate the manifest. TOML becomes verbose for deep nesting. Use named components, imports and simple scalar field references to keep it readable.
+
+Preserve the legacy Rust parser. Place the new evaluator and measured layout alongside the FontTools backend because it already has source faces and HarfBuzz. Use Rust for the CLI, shared graph, process isolation, content watcher, staging and independent checks. The subprocess boundary adds startup and marshaling cost. Python is required for Typeset checking and compilation. No author-supplied code participates. TOML syntax errors include parser locations. Semantic diagnostics currently use approximate source matches. A future lossless parser could supply exact spans.

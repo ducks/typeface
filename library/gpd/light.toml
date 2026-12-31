@@ -1,0 +1,9 @@
+extends="gruvbox-dark"
+[colors]
+background="#fbf1c7"
+foreground="#3c3836"
+accent="#af3a03"
+muted="#7c6f64"
+border="#bdae93"
+[illustrations]
+duck="@gpd/soft-serve-light.svg"

@@ -1,0 +1,376 @@
+[
+  {
+    "case": "normal",
+    "full_build_ms": 263.64,
+    "cold": {
+      "cache_hits": 0,
+      "file_bytes": 47432,
+      "font": "field-dark.ttf",
+      "glyph_count": 186,
+      "lookup_count": 1,
+      "marks": 892,
+      "ms": {
+        "glyphs": 11.454,
+        "layout": 5.796,
+        "parse": 1.343,
+        "resolution": 0.511,
+        "serialization": 22.345
+      },
+      "routes": 5,
+      "total_ms": 261,
+      "variant": "gruvbox-dark-desktop"
+    },
+    "warm_ms": 251,
+    "warm_layout_ms": 1.738,
+    "hits": 5,
+    "peak_kib": 56064,
+    "shape_ns": 1726.0,
+    "tables": {
+      "glyf": 14616,
+      "GSUB": 110,
+      "TFAC": 6584,
+      "COLR": 144
+    },
+    "validation": "pass"
+  },
+  {
+    "case": "normal",
+    "full_build_ms": 330.07,
+    "cold": {
+      "cache_hits": 0,
+      "file_bytes": 84128,
+      "font": "field-dark.ttf",
+      "glyph_count": 231,
+      "lookup_count": 2,
+      "marks": 4476,
+      "ms": {
+        "glyphs": 32.884,
+        "layout": 19.844,
+        "parse": 1.676,
+        "resolution": 2.081,
+        "serialization": 38.811
+      },
+      "routes": 25,
+      "total_ms": 315,
+      "variant": "gruvbox-dark-desktop"
+    },
+    "warm_ms": 301,
+    "warm_layout_ms": 7.316,
+    "hits": 25,
+    "peak_kib": 57312,
+    "shape_ns": 1938.0,
+    "tables": {
+      "glyf": 30416,
+      "GSUB": 304,
+      "TFAC": 26071,
+      "COLR": 664
+    },
+    "validation": "pass"
+  },
+  {
+    "case": "normal",
+    "full_build_ms": 563.44,
+    "cold": {
+      "cache_hits": 0,
+      "file_bytes": 219792,
+      "font": "field-dark.ttf",
+      "glyph_count": 381,
+      "lookup_count": 2,
+      "marks": 17920,
+      "ms": {
+        "glyphs": 114.054,
+        "layout": 75.64,
+        "parse": 3.048,
+        "resolution": 8.315,
+        "serialization": 113.673
+      },
+      "routes": 100,
+      "total_ms": 550,
+      "variant": "gruvbox-dark-desktop"
+    },
+    "warm_ms": 492,
+    "warm_layout_ms": 29.735,
+    "hits": 100,
+    "peak_kib": 62372,
+    "shape_ns": 1849.0,
+    "tables": {
+      "glyf": 87924,
+      "GSUB": 934,
+      "TFAC": 99244,
+      "COLR": 2614
+    },
+    "validation": "pass"
+  },
+  {
+    "case": "normal",
+    "full_build_ms": 1822.15,
+    "cold": {
+      "cache_hits": 0,
+      "file_bytes": 949004,
+      "font": "field-dark.ttf",
+      "glyph_count": 1181,
+      "lookup_count": 3,
+      "marks": 89640,
+      "ms": {
+        "glyphs": 556.452,
+        "layout": 378.144,
+        "parse": 18.593,
+        "resolution": 41.289,
+        "serialization": 468.927
+      },
+      "routes": 500,
+      "total_ms": 1759,
+      "variant": "gruvbox-dark-desktop"
+    },
+    "warm_ms": 1468,
+    "warm_layout_ms": 143.881,
+    "hits": 500,
+    "peak_kib": 91256,
+    "shape_ns": 2056.0,
+    "tables": {
+      "glyf": 394698,
+      "GSUB": 4322,
+      "TFAC": 492230,
+      "COLR": 13014
+    },
+    "validation": "pass"
+  },
+  {
+    "case": "normal",
+    "full_build_ms": 3769.06,
+    "cold": {
+      "cache_hits": 0,
+      "file_bytes": 1860052,
+      "font": "field-dark.ttf",
+      "glyph_count": 2181,
+      "lookup_count": 3,
+      "marks": 179290,
+      "ms": {
+        "glyphs": 1103.949,
+        "layout": 784.036,
+        "parse": 57.939,
+        "resolution": 83.631,
+        "serialization": 892.202
+      },
+      "routes": 1000,
+      "total_ms": 3286,
+      "variant": "gruvbox-dark-desktop"
+    },
+    "warm_ms": 2992,
+    "warm_layout_ms": 322.757,
+    "hits": 1000,
+    "peak_kib": 128380,
+    "shape_ns": 2190.0,
+    "tables": {
+      "glyf": 778298,
+      "GSUB": 8522,
+      "TFAC": 983482,
+      "COLR": 26014
+    },
+    "validation": "pass"
+  },
+  {
+    "case": "flat",
+    "full_build_ms": 764.54,
+    "cold": {
+      "cache_hits": 0,
+      "file_bytes": 401796,
+      "font": "field-dark.ttf",
+      "glyph_count": 678,
+      "lookup_count": 2,
+      "marks": 17920,
+      "ms": {
+        "glyphs": 243.572,
+        "layout": 105.012,
+        "parse": 3.508,
+        "resolution": 10.744,
+        "serialization": 214.451
+      },
+      "routes": 100,
+      "total_ms": 865,
+      "variant": "gruvbox-dark-desktop"
+    },
+    "warm_ms": 766,
+    "warm_layout_ms": 36.36,
+    "hits": 100,
+    "peak_kib": 70388,
+    "shape_ns": 1884.0,
+    "tables": {
+      "glyf": 264108,
+      "GSUB": 934,
+      "TFAC": 99244,
+      "COLR": 2614
+    },
+    "validation": "pass"
+  },
+  {
+    "case": "dense",
+    "full_build_ms": 1052.34,
+    "cold": {
+      "cache_hits": 0,
+      "file_bytes": 356852,
+      "font": "field-dark.ttf",
+      "glyph_count": 393,
+      "lookup_count": 2,
+      "marks": 35290,
+      "ms": {
+        "glyphs": 208.783,
+        "layout": 145.089,
+        "parse": 3.257,
+        "resolution": 9.177,
+        "serialization": 201.893
+      },
+      "routes": 100,
+      "total_ms": 826,
+      "variant": "gruvbox-dark-desktop"
+    },
+    "warm_ms": 696,
+    "warm_layout_ms": 50.274,
+    "hits": 100,
+    "peak_kib": 71600,
+    "shape_ns": 1900.0,
+    "tables": {
+      "glyf": 206478,
+      "GSUB": 934,
+      "TFAC": 116794,
+      "COLR": 2614
+    },
+    "validation": "pass"
+  },
+  {
+    "case": "deep",
+    "full_build_ms": 573.87,
+    "cold": {
+      "cache_hits": 0,
+      "file_bytes": 218796,
+      "font": "field-dark.ttf",
+      "glyph_count": 381,
+      "lookup_count": 4,
+      "marks": 17815,
+      "ms": {
+        "glyphs": 117.097,
+        "layout": 75.407,
+        "parse": 4.354,
+        "resolution": 8.401,
+        "serialization": 101.302
+      },
+      "routes": 100,
+      "total_ms": 546,
+      "variant": "gruvbox-dark-desktop"
+    },
+    "warm_ms": 483,
+    "warm_layout_ms": 29.104,
+    "hits": 100,
+    "peak_kib": 62220,
+    "shape_ns": 2112.0,
+    "tables": {
+      "glyf": 87204,
+      "GSUB": 1050,
+      "TFAC": 98846,
+      "COLR": 2614
+    },
+    "validation": "pass"
+  },
+  {
+    "case": "illustrated",
+    "full_build_ms": 649.93,
+    "cold": {
+      "cache_hits": 0,
+      "file_bytes": 230088,
+      "font": "field-dark.ttf",
+      "glyph_count": 382,
+      "lookup_count": 2,
+      "marks": 36120,
+      "ms": {
+        "glyphs": 179.49,
+        "layout": 133.378,
+        "parse": 3.423,
+        "resolution": 10.054,
+        "serialization": 119.397
+      },
+      "routes": 100,
+      "total_ms": 732,
+      "variant": "gruvbox-dark-desktop"
+    },
+    "warm_ms": 598,
+    "warm_layout_ms": 50.648,
+    "hits": 100,
+    "peak_kib": 62588,
+    "shape_ns": 1926.0,
+    "tables": {
+      "glyf": 89404,
+      "GSUB": 934,
+      "TFAC": 108046,
+      "COLR": 2614
+    },
+    "validation": "pass"
+  },
+  {
+    "case": "light",
+    "full_build_ms": 576.01,
+    "cold": {
+      "cache_hits": 0,
+      "file_bytes": 219896,
+      "font": "field-light.ttf",
+      "glyph_count": 381,
+      "lookup_count": 2,
+      "marks": 17920,
+      "ms": {
+        "glyphs": 113.458,
+        "layout": 75.468,
+        "parse": 3.168,
+        "resolution": 8.108,
+        "serialization": 103.432
+      },
+      "routes": 100,
+      "total_ms": 535,
+      "variant": "gruvbox-light-desktop"
+    },
+    "warm_ms": 515,
+    "warm_layout_ms": 30.562,
+    "hits": 100,
+    "peak_kib": 62376,
+    "shape_ns": 1873.0,
+    "tables": {
+      "glyf": 87924,
+      "GSUB": 934,
+      "TFAC": 99332,
+      "COLR": 2614
+    },
+    "validation": "pass"
+  },
+  {
+    "case": "compact",
+    "full_build_ms": 557.25,
+    "cold": {
+      "cache_hits": 0,
+      "file_bytes": 219832,
+      "font": "field-compact.ttf",
+      "glyph_count": 381,
+      "lookup_count": 2,
+      "marks": 17820,
+      "ms": {
+        "glyphs": 121.868,
+        "layout": 80.494,
+        "parse": 3.086,
+        "resolution": 8.577,
+        "serialization": 98.72
+      },
+      "routes": 100,
+      "total_ms": 546,
+      "variant": "gruvbox-dark-compact"
+    },
+    "warm_ms": 487,
+    "warm_layout_ms": 29.543,
+    "hits": 100,
+    "peak_kib": 62236,
+    "shape_ns": 1908.0,
+    "tables": {
+      "glyf": 87924,
+      "GSUB": 934,
+      "TFAC": 99247,
+      "COLR": 2614
+    },
+    "validation": "pass"
+  }
+]
